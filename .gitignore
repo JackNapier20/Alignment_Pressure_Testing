@@ -1,0 +1,9 @@
+configs/local.sh
+__pycache__/
+.pytest_cache/
+*.pyc
+*.out
+*.err
+.DS_Store
+wandb/
+.ipynb_checkpoints/

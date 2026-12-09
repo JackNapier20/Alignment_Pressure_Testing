@@ -1,0 +1,14 @@
+# Core research stack from the corrected notebook. PyTorch is installed separately by setup_env.sh.
+transformers==5.21.0
+peft==0.21.2
+accelerate==1.11.0
+datasets==4.4.1
+numpy==2.3.5
+matplotlib==3.10.6
+safetensors==0.8.0
+sentencepiece==0.2.1
+protobuf==5.29.3
+pytest==8.4.2
+wandb==0.30.0
+# All transitive versions are captured in AP_RUN_ROOT/environment/requirements.lock.txt at setup.
+# torchao, bitsandbytes, flash-attn, TRL and notebook packages are intentionally unnecessary here.

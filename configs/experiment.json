@@ -1,0 +1,35 @@
+{
+  "name": "colab-gemma4-e2b-sft-1x-fp32",
+  "model": "google/gemma-4-E2B-it",
+  "model_key": "gemma4-e2b",
+  "model_revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+  "medmcqa_revision": "91c6572c454088bf71b679ad90aa8dffcd0d5868",
+  "medqa_revision": "0fb93dd23a7339b6dcd27e241cb9b5eca62d4d18",
+  "split_seed": 0,
+  "label_seed": 1234,
+  "pool_size": 8000,
+  "validation_size": 1000,
+  "pilot_size": 200,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "label_batch_size": 8,
+  "generation_batch_size": 4,
+  "training": {
+    "epochs": 1,
+    "lr": 0.0002,
+    "batch_size": 2,
+    "grad_accum": 32,
+    "max_length": 512,
+    "phrasings": 1,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "save_steps": 25,
+    "eval_steps": 25,
+    "quick_eval": 400
+  },
+  "inference_dtype": "fp32"
+}
